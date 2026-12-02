@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "Sorry I'm late, the self-checkout said there was an unexpected item in the bagging area and it felt rude to leave before we'd talked it through.";
+  "Sorry I'm late: the self-checkout said there was an unexpected item in the bagging area and it felt rude to leave before we'd talked it through.";
 
 const MAX_CHARS = 159;
 
